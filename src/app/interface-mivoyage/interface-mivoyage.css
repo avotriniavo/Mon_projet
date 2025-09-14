@@ -1,0 +1,199 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-weight: bolder;
+}
+header{
+  position: sticky;
+  top: 0 ;
+  box-shadow: 0 2px 5px rgba(53, 50, 50, 0.76);
+  background-color: rgb(255, 255, 255);
+  z-index: 100;
+  font-size: 30px;
+}
+.row{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo{
+  padding: 0 2rem;
+}
+.logo a{
+color:  hsl(142, 82%, 18%);
+}
+.links{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+}
+li{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: black;
+}
+.ico{
+  color: hsl(142, 82%, 18%);
+  padding: 1.2rem 4rem;
+  font-size: 40px;
+}
+.bar{
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+.btn2{
+ padding: 0.2rem;
+ background-color:  hsl(142, 82%, 18%);
+ padding: 0.5rem;
+ gap: 1rem;
+}
+.con:hover{
+  background-color: rgba(255, 0, 0, 0.863);
+  padding: 0.5rem;
+  font-size: 20px;
+  color: white;
+}
+.con{
+  font-size: 20px;
+  background-color: transparent;
+  padding: 0.5rem;
+  border-radius: 5px;
+  gap: 0.5rem;
+}
+.gr{
+  background-color: hwb(142 3% 67%);
+  width: 100%;
+  height: 40vh;
+  color: white;
+}
+.green p{
+  padding: 0 2rem;
+  color: white;
+  font-size: 25px;
+}
+h1{
+  padding: 1rem;
+  font-size: 80px;
+}
+.etapes4{
+  padding: 4rem;
+}
+
+.forme{
+  padding: 1.5rem;
+  box-shadow: 0 1px 6px rgba(53, 50, 50, 0.096);
+  transition: 0.3s ease;
+  border-radius: 15px;
+}
+
+.forme:hover{
+  transform: scale(1.01);
+  transition: 0.3s ease;
+  box-shadow: 0 4px 8px rgba(53, 50, 50, 0.76);
+}
+.plan{
+  text-align: center;
+  display: block;
+}
+.cercle{
+    background-color: hwb(142 3% 67%);
+    width: 60px;
+    height: 60px;
+    color: white;
+    border-radius: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+}
+h5{
+  color: black;
+  margin-top: 1rem;
+  padding: 0.5rem;
+  font-size: 20px;
+}
+p{
+  color: hwb(142 3% 67%);
+  font-size: 20px;
+  padding: 1rem;
+}
+
+.space{
+  justify-content: space-around;
+  padding: 2rem;
+}
+
+.forme1{
+  color: hwb(142 3% 67%);
+  font-size: 30px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 2px rgba(53, 50, 50, 0.096);
+  transition: 0.3s ease;
+  border-radius: 15px;
+  background-color: rgba(255, 255, 255, 0.856);
+}
+.forme1 h5{
+  font-size: 25px;
+}
+.forme1:hover{
+  box-shadow: 0 1px 2px rgba(53, 50, 50, 0.76);
+}
+.sec3{
+  background-color: hwb(142 3% 67% / 0.103);
+  padding: 2rem;
+}
+.sf{
+  gap: 1rem;
+}
+.question{
+  box-shadow: 0 4px 6px rgba(53, 50, 50, 0.247);
+  border-radius: 1rem                                                ;
+}
+.question:hover{
+  box-shadow: 0 4px 6px rgba(139, 134, 134, 0.801);
+}
+.question h5{
+  font-size: 28px;
+  font-weight: bolder;
+}
+.qu{
+  padding: 1rem;
+}
+.der{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hwb(142 3% 67%);
+  width: 100%;
+  height: 35vh;
+  color: white;
+}
+.pret h2{
+  font-size: 50px;
+  padding: 0.5rem;
+}
+.pret p{
+  font-size: 20px;
+  color: white;
+  padding: 2rem;
+}
+.bt{
+  color: hwb(142 3% 67%);
+  padding: 1rem;
+  font-size: 20px;
+  border-radius: 15px;
+}
+.foot{
+  display: flexbox;
+  color: white;
+}
+.foot p{
+  color: white;
+}
